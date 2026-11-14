@@ -26,7 +26,6 @@ coverage/
 .nyc_output/
 
 # IDEs and editors
-.vscode/
 .idea/
 *.suo
 *.ntvs*
